@@ -3,7 +3,7 @@ module github.com/alexeyco/zerv
 go 1.27.0
 
 require (
-	github.com/nats-io/nats.go v1.55.0
+	github.com/nats-io/nats.go v1.56.0
 	golang.org/x/sys v0.48.0
 	google.golang.org/grpc v1.85.0
 )
