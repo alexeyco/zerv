@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
+  <title id="title">zerv</title>
+  <desc id="description">A single incoming connection branches into three services.</desc>
+  <rect width="1200" height="280" fill="#0b1220" />
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="64" y="151" fill="#e7edf7" font-size="62" font-weight="600" letter-spacing="-2">zerv</text>
+    <text x="68" y="190" fill="#8493aa" font-size="13" letter-spacing="3">gRPC services in Go</text>
+  </g>
+  <g fill="none" stroke="#27364d" stroke-width="2">
+    <path d="M650 68h130v144H650 M650 104h94 M650 176h94 M816 32v216 M852 32v216 M888 32v216 M924 32v216"/>
+    <path d="M960 68h160 M960 104h86 M960 140h160 M960 176h86 M960 212h160"/>
+    <path d="M996 32v216 M1084 32v216 M1120 32v216"/>
+  </g>
+  <g fill="none" stroke="#4f8cff" stroke-width="3">
+    <path d="M650 140h202v-72h196 M852 140h196 M852 140v72h196"/>
+    <path d="M1084 68h36 M1084 140h36 M1084 212h36"/>
+  </g>
+  <g fill="#4f8cff">
+    <circle cx="650" cy="140" r="4"/>
+    <rect x="845" y="133" width="14" height="14"/>
+    <rect x="1041" y="61" width="14" height="14"/>
+    <rect x="1041" y="133" width="14" height="14"/>
+    <rect x="1041" y="205" width="14" height="14"/>
+  </g>
+</svg>
