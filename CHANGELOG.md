@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] - 2026-12-26
+
+- Updated `github.com/nats-io/nats.go` to `v1.56.0`.
+- Updated `google.golang.org/grpc` to `v1.86.0`.
+- Updated `golang.org/x/sys` to `v0.51.0`.
+
 ## [0.1.0] - 2026-12-26
 
 - Added typed registration and grouped registration for gRPC services.
